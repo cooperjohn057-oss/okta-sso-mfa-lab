@@ -1,1 +1,2 @@
-# okta-sso-mfa-lab
+# Okta Identity & Access Management Lab
+Designed and configured Okta single sign-on (SSO), group-based access, and multi-factor authentication (MFA) for johncooperlab.dev, a fictional 8-person company. The goal was to give each employee access to only the apps their role needs, require stronger authentication for sensitive teams, and restrict contractor access by network location. All of it was checked against 7 access scenarios.
