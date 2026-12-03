@@ -98,8 +98,6 @@ Created 4 groups in **Directory → Groups**, each with a one-line description o
 | Finance | ✅ | ✅ | Every time for Finance Portal | None |
 | IT | ✅ | ✅ | Default policy | None |
 | Contractors | ❌ | ❌ | Required at sign-in | Cooper Office only |
-## Screenshots
-Add screenshots to an `images/` folder in this repo and link them here:
 ## Testing: 7 Access Scenarios
 | # | Scenario | Expected Result | Actual Result | Pass |
 |---|---|---|---|:---:|
@@ -110,7 +108,8 @@ Add screenshots to an `images/` folder in this repo and link them here:
 | 5 | IT user (Aisha Bello) opens Finance Portal | Access granted via IT group | Access granted | ✅ |
 | 6 | Contractor (Sam Ortiz) signs in from Cooper Office IP | Allowed after MFA; no app tiles | Allowed, empty dashboard | ✅ |
 | 7 | Contractor (Nina Shah) signs in from outside the zone | Denied at Okta sign-in | "Unable to sign in"; deny logged in System Log | ✅ |
- 
+## Screenshots
+Add screenshots to an `images/` folder in this repo and link them here: 
 Each result was confirmed in **Reports → System Log**, which records the matched policy rule, IP address, and outcome for every sign-in.
 ```markdown
 ![Group assignments](images/groups.png)
