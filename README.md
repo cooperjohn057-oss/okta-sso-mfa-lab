@@ -112,10 +112,12 @@ Created 4 groups in **Directory → Groups**, each with a one-line description o
 Add screenshots to an `images/` folder in this repo and link them here: 
 Each result was confirmed in **Reports → System Log**, which records the matched policy rule, IP address, and outcome for every sign-in.
 ```markdown
-![Group assignments](images/groups.png)
-![SAML configuration](images/saml-config.png)
-![Finance MFA policy](images/finance-mfa-policy.png)
-![Contractor network zone](images/network-zone.png)
+![01 Admin Console](images/01 Admin Console.png)
+![02 Groups](images/02 Groups.png)
+![03 8 Test Users](images/03 8 Test Users.png)
+![04 Connecting a SAML App with single sign on](images/04 Connecting a SAML App with single sign ony.png)
+![05 Second App for Everyone](images/05 Second App for Everyone.png)
+![06 Required MFA for Finance](images/04 Connecting a SAML App with single sign ony.png)
 ```
  
 ## Security Considerations
