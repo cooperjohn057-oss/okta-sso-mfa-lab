@@ -112,7 +112,7 @@ Created 4 groups in **Directory → Groups**, each with a one-line description o
 Add screenshots to an `images/` folder in this repo and link them here: 
 Each result was confirmed in **Reports → System Log**, which records the matched policy rule, IP address, and outcome for every sign-in.
 ```markdown
-![01 Admin Console](images/01 Admin Console.png)
+![01 Admin Console](01%20Admin%20Console.png)
 ![02 Groups](images/02 Groups.png)
 ![03 8 Test Users](images/03 8 Test Users.png)
 ![04 Connecting a SAML App with single sign on](images/04 Connecting a SAML App with single sign ony.png)
